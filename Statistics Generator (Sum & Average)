@@ -1,0 +1,7 @@
+class Stats {
+    public static void main(String[] args) {
+        int a[]={2,4,6},s=0;
+        for(int i:a) s+=i;
+        System.out.print("Sum="+s+" Avg="+(s/a.length));
+    }
+}
